@@ -1,0 +1,5 @@
+# Sauvegardes All-in-One WP Migration (fichiers volumineux, hors dépôt)
+wp-content/ai1wm-backups/
+
+# Fichiers système macOS
+.DS_Store
